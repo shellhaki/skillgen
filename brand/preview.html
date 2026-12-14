@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>skillgen brand preview</title>
+<style>
+  :root { --paper: #FFFFFF; --mist: #F3F5F9; --ink: #141B29; --line: #E7ECF3; }
+  body { font-family: system-ui, sans-serif; background: var(--mist); color: var(--ink); margin: 0; padding: 32px; }
+  h1 { font-size: 24px; margin: 0 0 4px; } p.sub { color: #67748C; margin: 0 0 24px; }
+  h2 { font-size: 16px; margin: 32px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 20px; text-align: center; }
+  .card.dark { background: var(--ink); border-color: var(--ink); }
+  .card h3 { font-size: 13px; font-weight: 600; margin: 12px 0 0; }
+  .card.dark h3 { color: #F2F4F8; }
+  .card img { max-width: 100%; height: 120px; object-fit: contain; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+  .sw { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
+  .sw .chip { height: 56px; } .sw .lbl { font-size: 12px; padding: 8px 10px; font-family: monospace; }
+</style>
+</head>
+<body>
+<h1>skillgen brand preview</h1>
+<p class="sub">Masters from <code>svg/</code>; swatches from <code>tokens.json</code>.</p>
+
+<h2>Masters on light</h2>
+<div class="grid">
+  <div class="card"><img src="svg/mark.svg" alt="mark"><h3>mark.svg</h3></div>
+  <div class="card"><img src="svg/mark-flat.svg" alt="mark flat"><h3>mark-flat.svg</h3></div>
+  <div class="card"><img src="svg/wordmark.svg" alt="wordmark"><h3>wordmark.svg</h3></div>
+  <div class="card"><img src="svg/lockup-horizontal.svg" alt="lockup horizontal"><h3>lockup-horizontal.svg</h3></div>
+  <div class="card"><img src="svg/lockup-stacked.svg" alt="lockup stacked"><h3>lockup-stacked.svg</h3></div>
+  <div class="card"><img src="svg/icon.svg" alt="icon"><h3>icon.svg</h3></div>
+  <div class="card"><img src="svg/favicon.svg" alt="favicon"><h3>favicon.svg</h3></div>
+</div>
+
+<h2>Mono + icon on dark</h2>
+<div class="grid">
+  <div class="card dark" style="color:#fff"><img src="svg/mark-mono.svg" alt="mark mono" style="color:#fff"><h3>mark-mono.svg (currentColor)</h3></div>
+  <div class="card dark"><img src="svg/icon.svg" alt="icon on dark"><h3>icon.svg</h3></div>
+</div>
+
+<h2>Color tokens</h2>
+<div class="swatches" id="swatches"></div>
+
+<script>
+fetch('tokens.json').then(r => r.json()).then(t => {
+  const box = document.getElementById('swatches');
+  const walk = (node, trail) => {
+    for (const [k, v] of Object.entries(node)) {
+      if (typeof v === 'string') {
+        const d = document.createElement('div');
+        d.className = 'sw';
+        d.innerHTML = `<div class="chip" style="background:${v}"></div><div class="lbl">${trail}.${k}<br>${v}</div>`;
+        box.appendChild(d);
+      } else walk(v, trail ? trail + '.' + k : k);
+    }
+  };
+  walk(t.color, 'color');
+});
+</script>
+</body>
+</html>

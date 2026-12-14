@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img">
+  <title>skillgen mark (flat, small sizes)</title>
+  <desc>Simplified two-color mark for 16 and 32 px use.</desc>
+  <rect x="2" y="2" width="28" height="28" rx="7" fill="#141B29"/>
+  <path d="M16,8 C17,13 19,15 24,16 C19,17 17,19 16,24 C15,19 13,17 8,16 C13,15 15,13 16,8 Z" fill="#EE5B25"/>
+</svg>
