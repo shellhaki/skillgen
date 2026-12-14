@@ -1,0 +1,26 @@
+# skillgen registry worker. Live deploy is out of scope for this build
+# (see README); this file makes deploy one credentials step away.
+name = "skillgen-registry"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+DELIVERY_BASE_URL = "https://cdn.skillgen.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "skillgen"
+database_id = "00000000-0000-0000-0000-000000000000" # set real id before deploy
+
+[[r2_buckets]]
+binding = "SKILLS"
+bucket_name = "skillgen-skills"
+
+[[queues.producers]]
+binding = "WEBHOOKS"
+queue = "skillgen-webhooks"
+
+# Secrets (never commit): set with `wrangler secret put <NAME>`
+# REGISTRY_ADMIN_TOKEN, RUNNER_TOKEN, GITHUB_WEBHOOK_SECRET,
+# GITHUB_APP_ID, GITHUB_APP_PRIVATE_KEY, GITHUB_OAUTH_CLIENT_ID,
+# GITHUB_OAUTH_CLIENT_SECRET

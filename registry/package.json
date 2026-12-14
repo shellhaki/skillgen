@@ -1,0 +1,20 @@
+{
+  "name": "@hstack/skillgen-registry",
+  "version": "0.1.0",
+  "description": "skillgen registry API, skill delivery, GitHub webhooks, and MCP server (Cloudflare Workers + D1 + R2).",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --test 'test/**/*.test.ts'",
+    "dev": "node src/local/dev.ts",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "license": "AGPL-3.0-only",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251212.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.0.0"
+  }
+}
