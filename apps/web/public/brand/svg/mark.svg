@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>skillgen mark</title>
+  <desc>Three fanned skill cards with a spark above.</desc>
+  <rect x="90" y="88" width="76" height="104" rx="14" fill="#3D4A63" transform="rotate(-16 128 140)"/>
+  <rect x="90" y="88" width="76" height="104" rx="14" fill="#3D4A63" transform="rotate(16 128 140)"/>
+  <rect x="90" y="88" width="76" height="104" rx="14" fill="#EE5B25"/>
+  <rect x="104" y="116" width="48" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="104" y="134" width="32" height="10" rx="5" fill="#FFFFFF"/>
+  <path d="M128,32 C131,46 136,51 150,54 C136,57 131,62 128,76 C125,62 120,57 106,54 C120,51 125,46 128,32 Z" fill="#141B29"/>
+</svg>

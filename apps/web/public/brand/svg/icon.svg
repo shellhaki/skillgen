@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img">
+  <title>skillgen app icon</title>
+  <desc>Skillgen mark centered on an ink tile.</desc>
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="#141B29"/>
+  <g transform="scale(2)">
+    <rect x="90" y="88" width="76" height="104" rx="14" fill="#FFFFFF" opacity="0.45" transform="rotate(-16 128 140)"/>
+    <rect x="90" y="88" width="76" height="104" rx="14" fill="#FFFFFF" opacity="0.7" transform="rotate(16 128 140)"/>
+    <rect x="90" y="88" width="76" height="104" rx="14" fill="#EE5B25"/>
+    <rect x="104" y="116" width="48" height="10" rx="5" fill="#FFFFFF"/>
+    <rect x="104" y="134" width="32" height="10" rx="5" fill="#FFFFFF"/>
+    <path d="M128,32 C131,46 136,51 150,54 C136,57 131,62 128,76 C125,62 120,57 106,54 C120,51 125,46 128,32 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

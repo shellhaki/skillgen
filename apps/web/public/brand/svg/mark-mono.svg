@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>skillgen mark (mono)</title>
+  <desc>Single-color skillgen mark. Set the CSS color to recolor.</desc>
+  <g fill="currentColor">
+    <rect x="90" y="88" width="76" height="104" rx="14" transform="rotate(-16 128 140)"/>
+    <rect x="90" y="88" width="76" height="104" rx="14" transform="rotate(16 128 140)"/>
+    <rect x="90" y="88" width="76" height="104" rx="14"/>
+    <path d="M128,32 C131,46 136,51 150,54 C136,57 131,62 128,76 C125,62 120,57 106,54 C120,51 125,46 128,32 Z"/>
+  </g>
+</svg>

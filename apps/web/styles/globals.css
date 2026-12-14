@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-ink-950: var(--ink-950);
+  --color-ink-900: var(--ink-900);
+  --color-ink-600: var(--ink-600);
+  --color-ink-400: var(--ink-400);
+  --color-ink-200: var(--ink-200);
+  --color-ink-100: var(--ink-100);
+  --color-ember-700: var(--ember-700);
+  --color-ember-600: var(--ember-600);
+  --color-ember-500: var(--ember-500);
+  --color-ember-400: var(--ember-400);
+  --color-ember-200: var(--ember-200);
+  --color-ember-100: var(--ember-100);
+  --color-paper: var(--paper);
+  --color-mist: var(--mist);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Docs prose (server-rendered Markdown). */
+.prose-sg {
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.prose-sg h1 { font-size: 2rem; font-weight: 700; margin: 0 0 1rem; letter-spacing: -0.02em; }
+.prose-sg h2 { font-size: 1.4rem; font-weight: 700; margin: 2.2rem 0 0.8rem; letter-spacing: -0.01em; }
+.prose-sg h3 { font-size: 1.1rem; font-weight: 700; margin: 1.6rem 0 0.6rem; }
+.prose-sg p { margin: 0.8rem 0; }
+.prose-sg ul, .prose-sg ol { margin: 0.8rem 0; padding-left: 1.5rem; }
+.prose-sg ul { list-style: disc; }
+.prose-sg ol { list-style: decimal; }
+.prose-sg li { margin: 0.3rem 0; }
+.prose-sg a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.prose-sg code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--surface-2);
+  border: 1px solid var(--soft-border);
+  border-radius: var(--radius-sm);
+  padding: 0.1em 0.35em;
+}
+.prose-sg pre {
+  background: var(--ink-950);
+  color: #f2f4f8;
+  border-radius: var(--radius-md);
+  padding: 1rem 1.2rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+.prose-sg pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.85rem;
+}
+.prose-sg table { border-collapse: collapse; margin: 1rem 0; width: 100%; font-size: 0.92rem; }
+.prose-sg th, .prose-sg td { border: 1px solid var(--border); padding: 0.5rem 0.75rem; text-align: left; }
+.prose-sg th { background: var(--surface-2); }
+.prose-sg blockquote { border-left: 3px solid var(--primary); padding-left: 1rem; color: var(--muted); margin: 1rem 0; }
+.prose-sg hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
