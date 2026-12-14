@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+out/
+build/
+*.log
+.env
+.dev.vars
+.wrangler/
+.hstack/ui/references/
+.hstack/ui/screens/
+__pycache__/
+*.pyc
+coverage/
+.DS_Store
