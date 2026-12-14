@@ -26,8 +26,7 @@ never commit `.env`.
 ## Status
 
 Built in one shot, December 2026. Component builds and tests pass locally (see
-each README), except `cli/`, which is still scaffold-only: no implementation
-landed for it. Live Cloudflare deploy and live boxd/Ember generation runs have
+each README). Live Cloudflare deploy and live boxd/Ember generation runs have
 not been executed yet; see `registry/README.md` and `runner/README.md`.
 
 ## License
