@@ -1,0 +1,11 @@
+{
+  "license": "AGPL-3.0-only",
+  "name": "skillgen-docs",
+  "private": true,
+  "scripts": {
+    "preview": "node preview.mjs",
+    "test": "node --test test/"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
