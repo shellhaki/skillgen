@@ -1,0 +1,12 @@
+{
+  "job_id": "fixture-001",
+  "tag": "local/sample",
+  "source": {
+    "type": "upload",
+    "files": [
+      {"path": "README.md", "content_b64": "IyBzYW1wbGUKCkEgc21hbGwgZml4dHVyZSByZXBvIGZvciBydW5uZXIgZHJ5LXJ1bnMuCg=="},
+      {"path": "pkg/serve.go", "content_b64": "cGFja2FnZSBzZXJ2ZQoKLy8gU2VydmUgc3RhcnRzIHRoZSBkZW1vIHNlcnZlci4KZnVuYyBTZXJ2ZShhZGRyIHN0cmluZykgZXJyb3IgeyByZXR1cm4gbmlsIH0K"},
+      {"path": "pkg/serve_test.go", "content_b64": "cGFja2FnZSBzZXJ2ZQoKZnVuYyBFeGFtcGxlU2VydmUoKSB7IH0K"}
+    ]
+  }
+}
